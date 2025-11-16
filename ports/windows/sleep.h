@@ -26,6 +26,8 @@
 #ifndef MICROPY_INCLUDED_WINDOWS_SLEEP_H
 #define MICROPY_INCLUDED_WINDOWS_SLEEP_H
 
+void init_sleep(void);
+void deinit_sleep(void);
 // The main sleep implementation for the Windows port.
 void msec_sleep(double msec);
 
