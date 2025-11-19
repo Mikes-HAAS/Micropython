@@ -1,8 +1,9 @@
-Example of embedding MicroPython in a standalone C application
-==============================================================
+Example of embedding MicroPython in a standalone C application (minimal)
+========================================================================
 
-This directory contains a simple example of how to embed MicroPython in an
-existing C application.
+This directory contains a simple example of how to embed a minimal version of
+MicroPython in an existing C application.
+See also _embedding-full_ for a more full-featured version.
 
 A C application is represented here by the file `main.c`.  It executes two
 simple Python scripts which print things to the standard output.
